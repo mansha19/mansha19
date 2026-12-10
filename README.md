@@ -35,16 +35,7 @@
 ## 🛠️ Tech Stack
  
 <div align="center">
- 
-<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pandas,numpy,jupyter,mysql,git,github,html,css,js,php,vscode&perline=7" alt="skills"/>
- 
-<br/><br/>
- 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
- 
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/techstack.svg?v=1" width="100%" alt="Tech stack. Languages: Python, SQL, JavaScript, PHP. AI and ML: scikit-learn, TensorFlow, Keras, SciPy. Data and visualization: pandas, NumPy, Matplotlib, Seaborn. Web and database: HTML, CSS, MySQL. Tools: Git, GitHub, Jupyter, VS Code, Streamlit."/>
 </div>
  
 <!-- ===================== PROJECTS ===================== -->
