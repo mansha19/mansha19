@@ -41,62 +41,22 @@
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
  
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
- 
-### 📈 [Lending Club Default Risk](https://github.com/mansha19/lending-club-default-risk)
-EDA + hypothesis testing on **70K loans (2013–2016)** to find what drives default, with an interactive **Streamlit** dashboard. *(forked & studied)*
- 
-`Python` `pandas` `SciPy` `statsmodels` `Streamlit`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🎓 [Student Information System](https://github.com/mansha19/sis_project)
-A student management system with a PHP backend.
- 
-`PHP` `HTML` `CSS`
- 
-</td>
+<td width="50%"><a href="https://github.com/mansha19/lending-club-default-risk"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/proj_lending.svg?v=1" width="100%" alt="Lending Club Default Risk project card"/></a></td>
+<td width="50%"><a href="https://github.com/mansha19/sis_project"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/proj_sis.svg?v=1" width="100%" alt="Student Information System project card"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
- 
-### 🧮 [Calculator](https://github.com/mansha19/Calculator)
-A clean, working browser calculator.
- 
-`HTML` `CSS` `JavaScript`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🔮 [Marble](https://github.com/mansha19/marble)
-A front-end web project.
- 
-`HTML` `CSS`
- 
-</td>
+<td width="50%"><a href="https://github.com/mansha19/Calculator"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/proj_calc.svg?v=1" width="100%" alt="Calculator project card"/></a></td>
+<td width="50%"><a href="https://github.com/mansha19/marble"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/proj_marble.svg?v=1" width="100%" alt="Marble project card"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
- 
-### 🌐 [Web Projects](https://github.com/mansha19/projects)
-My web development practice collection.
- 
-`HTML` `CSS`
- 
-</td>
-<td width="50%" valign="top">
- 
-### 📚 [JavaScript Journey](https://github.com/mansha19/javascript)
-Learning JavaScript one concept at a time.
- 
-`JavaScript`
- 
-</td>
+<td width="50%"><a href="https://github.com/mansha19/projects"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/proj_projects.svg?v=1" width="100%" alt="Web Projects project card"/></a></td>
+<td width="50%"><a href="https://github.com/mansha19/javascript"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/proj_js.svg?v=1" width="100%" alt="JavaScript Journey project card"/></a></td>
 </tr>
 </table>
+</div>
  
 <!-- ===================== STATS ===================== -->
 ## 📊 GitHub Analytics
