@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="274" viewBox="0 0 495 274">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1040"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C9FF"/><stop offset="1" stop-color="#8E54E9"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
+.t{font-size:19px;font-weight:700;fill:url(#ac)}
+.l{font-size:14px;fill:#c9d1f0}
+.v{font-size:15px;font-weight:700;fill:#ffffff}
+.row{opacity:0;animation:in .6s ease forwards}
+@keyframes in{to{opacity:1}}
+</style>
+<rect x="1" y="1" width="493" height="272" rx="14" fill="url(#bg)" stroke="#33336b"/>
+<text x="25" y="38" class="t">Top Languages</text>
+<g class="row" style="animation-delay:0.0s"><text x="25" y="84" class="l">HTML</text><rect x="150" y="72" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="72" width="75" height="12" rx="6" fill="#E34F26"/><text x="465" y="84" class="v" text-anchor="end" style="font-size:12px">28%</text></g>
+<g class="row" style="animation-delay:0.15s"><text x="25" y="118" class="l">PHP</text><rect x="150" y="106" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="106" width="74" height="12" rx="6" fill="#777BB4"/><text x="465" y="118" class="v" text-anchor="end" style="font-size:12px">27%</text></g>
+<g class="row" style="animation-delay:0.3s"><text x="25" y="152" class="l">CSS</text><rect x="150" y="140" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="140" width="60" height="12" rx="6" fill="#1572B6"/><text x="465" y="152" class="v" text-anchor="end" style="font-size:12px">22%</text></g>
+<g class="row" style="animation-delay:0.44999999999999996s"><text x="25" y="186" class="l">JavaScript</text><rect x="150" y="174" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="174" width="53" height="12" rx="6" fill="#F7DF1E"/><text x="465" y="186" class="v" text-anchor="end" style="font-size:12px">20%</text></g>
+<g class="row" style="animation-delay:0.6s"><text x="25" y="220" class="l">Hack</text><rect x="150" y="208" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="208" width="7" height="12" rx="6" fill="#8E54E9"/><text x="465" y="220" class="v" text-anchor="end" style="font-size:12px">2%</text></g>
+<g class="row" style="animation-delay:0.75s"><text x="25" y="254" class="l">Python</text><rect x="150" y="242" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="242" width="4" height="12" rx="6" fill="#3776AB"/><text x="465" y="254" class="v" text-anchor="end" style="font-size:12px">0%</text></g>
+</svg>
