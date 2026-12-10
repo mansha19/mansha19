@@ -64,7 +64,7 @@ class Mansha:
  
 </div>
  
-> 📌 *Tip: edit this table to match the exact modules you've completed.*
+
  
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
