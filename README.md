@@ -20,51 +20,16 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👩‍💻 About Me
  
-<table>
-<tr>
-<td width="60%" valign="top">
- 
-```python
-class Mansha:
-    def __init__(self):
-        self.role     = "AI & Data Science Learner"
-        self.learning = "C-DAC Artificial Intelligence"
-        self.stack    = ["Python", "ML", "Deep Learning", "SQL"]
-        self.also     = ["HTML", "CSS", "JavaScript", "PHP"]
-        self.location = "India 🇮🇳"
-        self.open_to  = "Internships • Projects • Collabs"
- 
-    def mission(self):
-        return "Build AI that solves real problems"
-```
- 
-</td>
-<td width="40%" valign="top">
- 
-🎓 Pursuing **C-DAC AI course**<br/>
-📊 Finding stories inside messy data<br/>
-🌱 Web dev ➜ now going deep into **AI**<br/>
-🤝 Looking for **internships & collabs**<br/>
-💬 Ask me about **Python, EDA, ML basics**
- 
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/about.svg?v=1" width="100%" alt="About Mansha: AI and Data Science learner pursuing the C-DAC Artificial Intelligence course, open to internships, projects and collaborations"/>
+</div>
  
 <!-- ===================== CDAC ===================== -->
 ## 🎓 Currently Learning — C-DAC AI
  
 <div align="center">
- 
-| 🐍 Python & Data | 🤖 Machine Learning | 🧠 Deep Learning | 💬 NLP & Vision |
-|:---:|:---:|:---:|:---:|
-| Python, NumPy, pandas | Regression, Classification | Neural Networks | Text processing |
-| Matplotlib, Seaborn | Clustering, Model Evaluation | TensorFlow / Keras | Image-based models |
-| SQL & Git | Scikit-learn | CNN / RNN basics | Streamlit demos |
- 
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/learning.svg?v=1" width="100%" alt="C-DAC AI modules: Python and Data, Machine Learning, Deep Learning, NLP and Vision"/>
 </div>
- 
-
  
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
