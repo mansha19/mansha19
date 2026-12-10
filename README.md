@@ -1,5 +1,4 @@
-## Hi there 👋
-
+I'm a PGCP-AI student at CDAC, based in Mumbai, building hands-on projects in machine learning and data analytics.
 <!--
 **mansha19/mansha19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
