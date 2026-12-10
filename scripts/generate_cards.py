@@ -1,6 +1,8 @@
-"""Generates assets/stats.svg and assets/langs.svg for the profile README.
-Uses only the GitHub API + the built-in GITHUB_TOKEN. No third-party servers."""
-import json, os, sys, urllib.request
+"""Builds the AI-style analytics cards for the profile README:
+assets/stats.svg, langs.svg, streak.svg, heatmap.svg
+Uses only the GitHub API + the built-in GITHUB_TOKEN (no outside servers)."""
+import json, os, datetime as dt
+import urllib.request
 from xml.sax.saxutils import escape
 
 USER = os.environ.get("GH_USER", "mansha19")
@@ -19,6 +21,7 @@ def api(url, data=None):
         return json.load(r)
 
 
+# ------------------------------------------------------------------ data
 user = api(f"https://api.github.com/users/{USER}")
 repos, page = [], 1
 while True:
@@ -30,17 +33,21 @@ while True:
 
 own = [r for r in repos if not r["fork"]]
 stars = sum(r["stargazers_count"] for r in own)
-forks = sum(r["forks_count"] for r in own)
 
-contrib = None
+calendar = None  # list of (date, count)
+total_contrib = None
 if TOKEN:
     try:
-        q = {"query": 'query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{totalContributions}}}}',
+        q = {"query": """query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{
+              totalContributions weeks{contributionDays{date contributionCount}}}}}}""",
              "variables": {"l": USER}}
         res = api("https://api.github.com/graphql", json.dumps(q).encode())
-        contrib = res["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+        cal = res["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+        total_contrib = cal["totalContributions"]
+        calendar = [(dt.date.fromisoformat(d["date"]), d["contributionCount"])
+                    for w in cal["weeks"] for d in w["contributionDays"]]
     except Exception as e:
-        print("contrib skipped:", e)
+        print("calendar skipped:", e)
 
 langs = {}
 for r in own:
@@ -50,69 +57,201 @@ for r in own:
     except Exception as e:
         print("lang skipped", r["name"], e)
 
-BG = """<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1040"/></linearGradient>
-<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C9FF"/><stop offset="1" stop-color="#8E54E9"/></linearGradient>
+# ------------------------------------------------------------------ shared style
+STYLE = """<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".6" stop-color="#120c33"/><stop offset="1" stop-color="#06263f"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C9FF"/><stop offset=".55" stop-color="#8E54E9"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00C9FF" stop-opacity=".7"/><stop offset=".5" stop-color="#8E54E9" stop-opacity=".5"/><stop offset="1" stop-color="#FF6B9D" stop-opacity=".7"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
 text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
-.t{font-size:19px;font-weight:700;fill:url(#ac)}
-.l{font-size:14px;fill:#c9d1f0}
-.v{font-size:15px;font-weight:700;fill:#ffffff}
-.row{opacity:0;animation:in .6s ease forwards}
+.mono{font-family:Consolas,Menlo,'Courier New',monospace}
+.prompt{font-size:14px;fill:#00C9FF}
+.dim{fill:#8f9bd6}
+.lab{font-size:12px;fill:#9fb0ff;letter-spacing:1px}
+.num{font-size:28px;font-weight:800;fill:url(#ac)}
+.l{font-size:13px;fill:#d6dcff}
+.in{opacity:0;animation:in .7s ease forwards}
+.cur{animation:blink 1s steps(1) infinite}
 @keyframes in{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
 </style>"""
 
 
-def stats_svg():
-    rows = [("Public repositories", len(own) + sum(1 for r in repos if r["fork"]), "#00C9FF"),
-            ("Own repositories", len(own), "#8E54E9"),
-            ("Stars earned", stars, "#FFD166"),
-            ("Followers", user["followers"], "#06D6A0"),
-            ("Contributions (last year)", contrib if contrib is not None else "-", "#FF6B9D")]
-    h = 70 + 30 * len(rows)
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="495" height="{h}" viewBox="0 0 495 {h}">', BG,
-         f'<rect x="1" y="1" width="493" height="{h-2}" rx="14" fill="url(#bg)" stroke="#33336b"/>',
-         f'<text x="25" y="38" class="t">{escape(USER)} · GitHub Stats</text>',
-         '<g fill="#8E54E9" opacity=".5"><circle cx="455" cy="28" r="3"/><circle cx="470" cy="20" r="2.5"/><circle cx="470" cy="38" r="2.5"/></g>',
-         '<g stroke="#8E54E9" opacity=".4"><line x1="455" y1="28" x2="470" y2="20"/><line x1="455" y1="28" x2="470" y2="38"/></g>']
-    for i, (lab, val, col) in enumerate(rows):
-        y = 78 + 30 * i
-        s.append(f'<g class="row" style="animation-delay:{i*0.15}s"><circle cx="32" cy="{y-5}" r="6" fill="{col}"/>'
-                 f'<text x="50" y="{y}" class="l">{escape(lab)}</text>'
-                 f'<text x="465" y="{y}" class="v" text-anchor="end">{escape(str(val))}</text></g>')
-    s.append("</svg>")
-    return "\n".join(s)
+def open_svg(w, h):
+    return [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">', STYLE,
+            f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/>']
 
 
-COLORS = {"Python": "#3776AB", "HTML": "#E34F26", "CSS": "#1572B6", "JavaScript": "#F7DF1E", "PHP": "#777BB4",
-          "Jupyter Notebook": "#F37626", "TypeScript": "#3178C6", "Java": "#ED8B00", "C": "#A8B9CC", "C++": "#00599C",
-          "SCSS": "#C6538C", "Shell": "#89E051"}
+def prompt(text):
+    return (f'<text x="24" y="34" class="mono prompt">$ {escape(text)}<tspan class="cur">_</tspan></text>'
+            '<g fill="#FF6B9D"><circle cx="{0}" cy="26" r="4"/></g>')
 
 
-def langs_svg():
+def save(name, parts):
+    parts.append("</svg>")
+    open(f"{OUT}/{name}.svg", "w", encoding="utf-8").write("\n".join(parts))
+
+
+# ------------------------------------------------------------------ stats card
+def stats_card():
+    W, H = 495, 230
+    s = open_svg(W, H)
+    s.append(prompt(f"git stats --user {USER}").replace("{0}", str(W - 26)))
+    years = max(0, dt.date.today().year - int(user["created_at"][:4]))
+    tiles = [("REPOSITORIES", len(repos)), ("STARS EARNED", stars), ("FOLLOWERS", user["followers"]),
+             ("FOLLOWING", user["following"]),
+             ("CONTRIBUTIONS", total_contrib if total_contrib is not None else "-"),
+             ("ON GITHUB SINCE", user["created_at"][:4])]
+    for i, (lab, val) in enumerate(tiles):
+        x = 22 + (i % 3) * 152
+        y = 56 + (i // 3) * 82
+        s.append(f'<g class="in" style="animation-delay:{i*0.12}s">'
+                 f'<rect x="{x}" y="{y}" width="142" height="72" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12"/>'
+                 f'<text x="{x+14}" y="{y+26}" class="lab" style="font-size:10px">{lab}</text>'
+                 f'<text x="{x+14}" y="{y+57}" class="num" filter="url(#glow)">{escape(str(val))}</text></g>')
+    save("stats", s)
+
+
+# ------------------------------------------------------------------ languages card
+COLORS = {"Python": "#4B8BBE", "HTML": "#E34F26", "CSS": "#2965F1", "JavaScript": "#F7DF1E", "PHP": "#8892BF",
+          "Jupyter Notebook": "#F37626", "TypeScript": "#3178C6", "Java": "#ED8B00", "C": "#A8B9CC",
+          "C++": "#00599C", "SCSS": "#C6538C", "Shell": "#89E051"}
+FALLBACK = ["#00C9FF", "#8E54E9", "#FF6B9D", "#06D6A0", "#FFD166", "#5C7CFA"]
+
+
+def langs_card():
+    W, H = 495, 230
+    s = open_svg(W, H)
+    s.append(prompt("top --languages --source own-repos").replace("{0}", str(W - 26)))
     tot = sum(langs.values())
     items = sorted(langs.items(), key=lambda x: -x[1])[:6]
-    h = 70 + 34 * max(len(items), 1)
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="495" height="{h}" viewBox="0 0 495 {h}">', BG,
-         f'<rect x="1" y="1" width="493" height="{h-2}" rx="14" fill="url(#bg)" stroke="#33336b"/>',
-         '<text x="25" y="38" class="t">Top Languages</text>']
     if not items:
-        s.append('<text x="25" y="80" class="l">No language data yet</text>')
+        s.append('<text x="24" y="100" class="l">No language data yet</text>')
+        return save("langs", s)
+    # stacked bar
+    s.append('<clipPath id="cp"><rect x="24" y="58" width="447" height="16" rx="8"/></clipPath><g clip-path="url(#cp)" class="in">')
+    x = 24.0
     for i, (k, v) in enumerate(items):
-        y = 72 + 34 * i
-        pct = v / tot * 100
-        w = max(4, 270 * pct / 100)
-        col = COLORS.get(k, "#8E54E9")
-        s.append(f'<g class="row" style="animation-delay:{i*0.15}s">'
-                 f'<text x="25" y="{y+12}" class="l">{escape(k)}</text>'
-                 f'<rect x="150" y="{y}" width="270" height="12" rx="6" fill="#23234d"/>'
-                 f'<rect x="150" y="{y}" width="{w:.0f}" height="12" rx="6" fill="{col}"/>'
-                 f'<text x="465" y="{y+12}" class="v" text-anchor="end" style="font-size:12px">{pct:.0f}%</text></g>')
-    s.append("</svg>")
-    return "\n".join(s)
+        w = 447 * v / tot
+        s.append(f'<rect x="{x:.1f}" y="58" width="{w:.1f}" height="16" fill="{COLORS.get(k, FALLBACK[i % 6])}"/>')
+        x += w
+    s.append("</g>")
+    for i, (k, v) in enumerate(items):
+        col, row = divmod(i, 3)
+        cx = 24 + col * 230
+        cy = 112 + row * 36
+        c = COLORS.get(k, FALLBACK[i % 6])
+        s.append(f'<g class="in" style="animation-delay:{i*0.12}s">'
+                 f'<circle cx="{cx+6}" cy="{cy-4}" r="6" fill="{c}" filter="url(#glow)"/>'
+                 f'<text x="{cx+20}" y="{cy}" class="l">{escape(k)}</text>'
+                 f'<text x="{cx+200}" y="{cy}" class="l" text-anchor="end" style="font-weight:700">{v/tot*100:.0f}%</text></g>')
+    save("langs", s)
 
 
-open(f"{OUT}/stats.svg", "w", encoding="utf-8").write(stats_svg())
-open(f"{OUT}/langs.svg", "w", encoding="utf-8").write(langs_svg())
-print("done", len(repos), "repos", dict(list(langs.items())[:5]), "contrib", contrib)
+# ------------------------------------------------------------------ streak card
+def streaks():
+    days = sorted(calendar)
+    cur = 0
+    seq = days[:]
+    if seq and seq[-1][1] == 0:
+        seq = seq[:-1]
+    for d, c in reversed(seq):
+        if c > 0:
+            cur += 1
+        else:
+            break
+    cur_end = seq[-1][0] if seq else None
+    best, run, start, best_rng = 0, 0, None, None
+    for d, c in days:
+        if c > 0:
+            if run == 0:
+                start = d
+            run += 1
+            if run > best:
+                best, best_rng = run, (start, d)
+        else:
+            run = 0
+    return cur, best, best_rng, cur_end
+
+
+def fmt(d):
+    return d.strftime("%b %d").replace(" 0", " ")
+
+
+def streak_card():
+    W, H = 1000, 182
+    s = open_svg(W, H)
+    s.append(prompt("git streak --analyze").replace("{0}", str(W - 26)))
+    if calendar is None:
+        s.append('<text x="500" y="105" class="l" text-anchor="middle">Contribution data unavailable (run the workflow with a token)</text>')
+        return save("streak", s)
+    cur, best, rng, cur_end = streaks()
+    first, last = calendar[0][0], calendar[-1][0]
+    cols = [(167, total_contrib, "TOTAL CONTRIBUTIONS", f"{fmt(first)} – {fmt(last)}"),
+            (500, cur, "CURRENT STREAK", f"ending {fmt(cur_end)}" if cur_end and cur else "start one today"),
+            (833, best, "LONGEST STREAK", f"{fmt(rng[0])} – {fmt(rng[1])}" if rng else "-")]
+    for x in (333, 666):
+        s.append(f'<line x1="{x}" y1="60" x2="{x}" y2="145" stroke="#ffffff" stroke-opacity=".15"/>')
+    for i, (cx, val, lab, sub) in enumerate(cols):
+        s.append(f'<g class="in" style="animation-delay:{i*0.2}s">')
+        if i == 1:
+            frac = min(1.0, val / 30)
+            circ = 2 * 3.14159 * 34
+            s.append(f'<circle cx="{cx}" cy="92" r="34" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="7"/>'
+                     f'<circle cx="{cx}" cy="92" r="34" fill="none" stroke="url(#ac)" stroke-width="7" stroke-linecap="round" '
+                     f'stroke-dasharray="{circ*frac:.1f} {circ:.1f}" transform="rotate(-90 {cx} 92)" filter="url(#glow)"/>'
+                     f'<text x="{cx}" y="101" class="num" text-anchor="middle" style="font-size:26px">{val}</text>'
+                     f'<text x="{cx}" y="150" class="lab" text-anchor="middle">{lab}</text>'
+                     f'<text x="{cx}" y="166" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">{escape(sub)}</text>')
+        else:
+            s.append(f'<text x="{cx}" y="98" class="num" text-anchor="middle" style="font-size:38px" filter="url(#glow)">{val}</text>'
+                     f'<text x="{cx}" y="128" class="lab" text-anchor="middle">{lab}</text>'
+                     f'<text x="{cx}" y="146" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">{escape(sub)}</text>')
+        s.append("</g>")
+    save("streak", s)
+
+
+# ------------------------------------------------------------------ heatmap card
+LEVELS = ["#151a35", "#14456e", "#1294b8", "#00C9FF", "#B07CFF"]
+
+
+def heatmap_card():
+    W, H = 1000, 215
+    s = open_svg(W, H)
+    s.append(prompt("contributions --last-year --view heatmap").replace("{0}", str(W - 26)))
+    if calendar is None:
+        s.append('<text x="500" y="115" class="l" text-anchor="middle">Contribution data unavailable (run the workflow with a token)</text>')
+        return save("heatmap", s)
+    days = sorted(calendar)
+    mx = max(c for _, c in days) or 1
+    pad = (days[0][0].weekday() + 1) % 7  # Sunday-first rows
+    cells = [None] * pad + days
+    cs, gap, x0, y0 = 14, 4, 26, 62
+    last_month = None
+    for i, cell in enumerate(cells):
+        wk, row = divmod(i, 7)
+        if cell is None:
+            continue
+        d, c = cell
+        lvl = 0 if c == 0 else min(4, 1 + int(3 * (c - 1) / max(mx - 1, 1) + 0.0001)) if mx > 1 else 4
+        x, y = x0 + wk * (cs + gap), y0 + row * (cs + gap)
+        s.append(f'<rect x="{x}" y="{y}" width="{cs}" height="{cs}" rx="3" fill="{LEVELS[lvl]}" class="in" '
+                 f'style="animation-delay:{wk*0.03:.2f}s"><title>{d.isoformat()}: {c}</title></rect>')
+        if row == 0 and d.month != last_month and wk < 50:
+            s.append(f'<text x="{x}" y="54" class="lab" style="font-size:11px;letter-spacing:0">{d.strftime("%b")}</text>')
+            last_month = d.month
+    lx = W - 205
+    s.append(f'<text x="{lx-8}" y="{H-14}" class="lab" text-anchor="end" style="font-size:11px">Less</text>')
+    for i, c in enumerate(LEVELS):
+        s.append(f'<rect x="{lx+i*20}" y="{H-25}" width="14" height="14" rx="3" fill="{c}"/>')
+    s.append(f'<text x="{lx+108}" y="{H-14}" class="lab" style="font-size:11px">More</text>')
+    save("heatmap", s)
+
+
+stats_card()
+langs_card()
+streak_card()
+heatmap_card()
+print("done:", len(repos), "repos; langs", list(langs)[:5], "; contrib", total_contrib)
