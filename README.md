@@ -3,15 +3,7 @@
  
 <img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/header.svg?v=2" width="100%" alt="header"/>
  
-<a href="https://github.com/mansha19">
-  <img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/typing.svg" alt="Typing SVG"/>
-</a>
- 
-<br/><br/>
- 
-<img src="https://komarev.com/ghpvc/?username=mansha19&label=Profile%20Views&color=8E54E9&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/mansha19?label=Followers&style=for-the-badge&logo=github&color=6C63FF" alt="followers"/>
-<img src="https://img.shields.io/badge/C--DAC-AI%20Course-00C9FF?style=for-the-badge" alt="cdac"/>
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/status.svg?v=1" width="100%" alt="Status: learning AI and machine learning, C-DAC AI course, open to internships and collaborations"/>
  
 </div>
  
@@ -89,27 +81,28 @@ flowchart LR
 <!-- ===================== GOALS ===================== -->
 ## 🎯 Goals
  
-- [x] Started the **C-DAC AI** journey
-- [ ] Complete the course with a strong **capstone project**
-- [ ] Build & deploy **3 end-to-end ML projects**
-- [ ] Publish my own **Streamlit app**
-- [ ] Contribute to **open source**
-- [ ] Land an **AI / Data role**
+<div align="center">
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/goals.svg?v=1" width="100%" alt="Goals: started the C-DAC AI journey (done); complete the course with a strong capstone project; build and deploy 3 end-to-end ML projects; publish my own Streamlit app; contribute to open source; land an AI or data role"/>
+</div>
  
 <!-- ===================== CONNECT ===================== -->
 ## 🤝 Let's Connect
  
 <div align="center">
  
-<a href="https://www.linkedin.com/in/mansha-manglani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:manglanmansha@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/mansha19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<table>
+<tr>
+<td width="33%"><a href="https://www.linkedin.com/in/mansha-manglani"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/connect_linkedin.svg?v=1" width="100%" alt="LinkedIn: mansha-manglani"/></a></td>
+<td width="33%"><a href="mailto:manglanmansha@gmail.com"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/connect_email.svg?v=1" width="100%" alt="Email: manglanmansha@gmail.com"/></a></td>
+<td width="33%"><a href="https://github.com/mansha19"><img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/connect_github.svg?v=1" width="100%" alt="GitHub: mansha19"/></a></td>
+</tr>
+</table>
  
-<br/><br/>
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/quote.svg?v=1" width="100%" alt="Data is the new oil, but only if you refine it."/>
  
-*"Data is the new oil, but only if you refine it."* ✨
+<br/>
  
-<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/footer.svg?v=2" width="100%" alt="footer"/>
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/footer.svg?v=3" width="100%" alt="Thanks for stopping by. Let's build something intelligent together."/>
  
 </div>
  
