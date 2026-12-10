@@ -1,96 +1,188 @@
-<h1 align="center">Hi, I'm Mansha Manglani 👋</h1>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Learner;C-DAC+AI+Student;Python+%7C+Machine+Learning+%7C+Web+Dev;Turning+data+into+decisions" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6C63FF,50:8E54E9,100:00C9FF&text=Mansha%20Manglani&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%E2%80%A2%20C-DAC%20AI%20Student&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mansha19&label=Profile%20views&color=6C63FF&style=flat" />
-  <img src="https://img.shields.io/github/followers/mansha19?style=flat&logo=github&color=6C63FF" />
-</p>
+<a href="https://github.com/mansha19">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=620&lines=Learning+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+messy+data+into+decisions+%F0%9F%93%8A;Python+%E2%80%A2+ML+%E2%80%A2+Deep+Learning+%E2%80%A2+Web;Open+to+internships+%26+collaboration+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
 
----
+<br/><br/>
 
-## 🧑‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=mansha19&label=Profile%20Views&color=8E54E9&style=for-the-badge" alt="views"/>
+<img src="https://img.shields.io/github/followers/mansha19?label=Followers&style=for-the-badge&logo=github&color=6C63FF" alt="followers"/>
+<img src="https://img.shields.io/badge/C--DAC-AI%20Course-00C9FF?style=for-the-badge" alt="cdac"/>
 
-- 🎓 Currently pursuing the **C-DAC Artificial Intelligence course**
-- 🔭 Building skills in **Python, Machine Learning, Data Analysis and Deep Learning**
-- 🌱 Started with web development (HTML, PHP, JavaScript) and now moving into AI and data
-- 📊 Love finding the story hidden inside messy data
-- 📍 Based in India 🇮🇳
-- 📫 Open to internships, collaborations and learning together
+</div>
 
----
+<br/>
 
-## 🎓 Currently Learning: C-DAC AI
+<!-- ===================== ABOUT ===================== -->
+## 👩‍💻 About Me
 
-| Area | What I'm exploring |
-|------|--------------------|
-| 🐍 **Python** | Core Python, NumPy, pandas, Matplotlib / Seaborn |
-| 🤖 **Machine Learning** | Supervised & unsupervised learning, model evaluation |
-| 🧠 **Deep Learning** | Neural networks, TensorFlow / Keras |
-| 💬 **NLP & Computer Vision** | Text processing, image-based models |
-| 🗄️ **Data & Tools** | SQL, Git/GitHub, Jupyter, Streamlit |
+<table>
+<tr>
+<td width="60%" valign="top">
 
-> 📌 *Update this table with the exact modules you've covered so far.*
+```python
+class Mansha:
+    def __init__(self):
+        self.role     = "AI & Data Science Learner"
+        self.learning = "C-DAC Artificial Intelligence"
+        self.stack    = ["Python", "ML", "Deep Learning", "SQL"]
+        self.also     = ["HTML", "CSS", "JavaScript", "PHP"]
+        self.location = "India 🇮🇳"
+        self.open_to  = "Internships • Projects • Collabs"
 
----
+    def mission(self):
+        return "Build AI that solves real problems"
+```
 
+</td>
+<td width="40%" valign="top">
+
+🎓 Pursuing **C-DAC AI course**<br/>
+📊 Finding stories inside messy data<br/>
+🌱 Web dev ➜ now going deep into **AI**<br/>
+🤝 Looking for **internships & collabs**<br/>
+💬 Ask me about **Python, EDA, ML basics**
+
+</td>
+</tr>
+</table>
+
+<!-- ===================== CDAC ===================== -->
+## 🎓 Currently Learning — C-DAC AI
+
+<div align="center">
+
+| 🐍 Python & Data | 🤖 Machine Learning | 🧠 Deep Learning | 💬 NLP & Vision |
+|:---:|:---:|:---:|:---:|
+| Python, NumPy, pandas | Regression, Classification | Neural Networks | Text processing |
+| Matplotlib, Seaborn | Clustering, Model Evaluation | TensorFlow / Keras | Image-based models |
+| SQL & Git | Scikit-learn | CNN / RNN basics | Streamlit demos |
+
+</div>
+
+> 📌 *Tip: edit this table to match the exact modules you've completed.*
+
+<!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pandas,numpy,jupyter,mysql,git,github,html,css,js,php,vscode&perline=7" alt="skills"/>
+
+<br/><br/>
+
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
----
+</div>
 
+<!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| 📈 [**lending-club-default-risk**](https://github.com/mansha19/lending-club-default-risk) | EDA and hypothesis testing on 70K Lending Club loans (2013–2016) to find what drives default risk, with an interactive Streamlit dashboard *(forked & studied)* | Python, pandas, SciPy, statsmodels, Streamlit |
-| 🎓 [**sis_project**](https://github.com/mansha19/sis_project) | Student information system built with a PHP backend | PHP, HTML |
-| 🧮 [**Calculator**](https://github.com/mansha19/Calculator) | A clean, working calculator for the browser | HTML, CSS, JS |
-| 🔮 [**marble**](https://github.com/mansha19/marble) | A front-end web project | HTML |
-| 🌐 [**projects**](https://github.com/mansha19/projects) | Collection of my web development practice projects | HTML |
-| 📚 [**javascript**](https://github.com/mansha19/javascript) | My JavaScript learning journey, one concept at a time | JavaScript |
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 📈 [Lending Club Default Risk](https://github.com/mansha19/lending-club-default-risk)
+EDA + hypothesis testing on **70K loans (2013–2016)** to find what drives default, with an interactive **Streamlit** dashboard. *(forked & studied)*
 
-## 🎯 Goals for 2027
+`Python` `pandas` `SciPy` `statsmodels` `Streamlit`
 
-- [ ] Finish the C-DAC AI course with a strong capstone project
-- [ ] Build and deploy 3 end-to-end ML projects
-- [ ] Publish a Streamlit app of my own
-- [ ] Contribute to an open-source project
-- [ ] Land an AI / Data role
+</td>
+<td width="50%" valign="top">
 
----
+### 🎓 [Student Information System](https://github.com/mansha19/sis_project)
+A student management system with a PHP backend.
 
+`PHP` `HTML` `CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧮 [Calculator](https://github.com/mansha19/Calculator)
+A clean, working browser calculator.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔮 [Marble](https://github.com/mansha19/marble)
+A front-end web project.
+
+`HTML` `CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Web Projects](https://github.com/mansha19/projects)
+My web development practice collection.
+
+`HTML` `CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 [JavaScript Journey](https://github.com/mansha19/javascript)
+Learning JavaScript one concept at a time.
+
+`JavaScript`
+
+</td>
+</tr>
+</table>
+
+<!-- ===================== STATS ===================== -->
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mansha19&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansha19&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
----
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mansha19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=14400" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansha19&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=14400" alt="Top languages"/>
 
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mansha19&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mansha19&bg_color=1a1b27&color=8E54E9&line=6C63FF&point=00C9FF&area=true&area_color=6C63FF&hide_border=true" alt="Contribution graph" width="95%"/>
+
+</div>
+
+<!-- ===================== GOALS ===================== -->
+## 🎯 Goals
+
+- [x] Started the **C-DAC AI** journey
+- [ ] Complete the course with a strong **capstone project**
+- [ ] Build & deploy **3 end-to-end ML projects**
+- [ ] Publish my own **Streamlit app**
+- [ ] Contribute to **open source**
+- [ ] Land an **AI / Data role**
+
+<!-- ===================== CONNECT ===================== -->
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://github.com/mansha19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mansha-manglani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:manglanmansha@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<div align="center">
 
-<p align="center"><i>"Data is the new oil, but only if you refine it." ✨</i></p>
+<a href="https://www.linkedin.com/in/mansha-manglani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:manglanmansha.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/mansha19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
+
+*"Data is the new oil, but only if you refine it."* ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C9FF,50:8E54E9,100:6C63FF&section=footer" width="100%" alt="footer"/>
+
+</div>
