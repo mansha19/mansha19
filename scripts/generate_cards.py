@@ -250,8 +250,73 @@ def heatmap_card():
     save("heatmap", s)
 
 
+# ------------------------------------------------------------------ status bar (typing + live pills)
+LINES = ["Learning AI & Machine Learning", "Turning messy data into decisions",
+         "Python | ML | Deep Learning | Web", "Open to internships & collabs"]
+
+
+def status_card():
+    W, H = 1000, 150
+    s = open_svg(W, H)
+    CW, SLOT, CYC = 13.0, 4.0, 16.0
+    for i, line in enumerate(LINES):
+        n = len(line)
+        tw = n * CW
+        x0 = (W - (tw + 26)) / 2 + 26          # text start (after the "> " prompt)
+        s0 = i * SLOT / CYC
+        dt = 1.5 / n / CYC
+        end = (i * SLOT + 3.6) / CYC
+        kt = [0, s0] + [s0 + k * dt for k in range(1, n + 1)] + [end, 1]
+        wv = [0, 0] + [k * CW for k in range(1, n + 1)] + [0, 0]
+        kts = ";".join(f"{t:.5f}" for t in kt)
+        wvs = ";".join(f"{v:.1f}" for v in wv)
+        xvs = ";".join(f"{x0 + v:.1f}" for v in wv)
+        s.append(f'<g opacity="0"><animate attributeName="opacity" calcMode="discrete" keyTimes="0;{s0:.5f};{end:.5f};1" values="0;1;0;0" dur="{CYC}s" repeatCount="indefinite"/>'
+                 f'<clipPath id="c{i}"><rect x="{x0:.1f}" y="40" width="0" height="34"><animate attributeName="width" calcMode="discrete" keyTimes="{kts}" values="{wvs}" dur="{CYC}s" repeatCount="indefinite"/></rect></clipPath>'
+                 f'<text x="{x0-26:.1f}" y="66" class="mono" font-size="22" fill="#00C9FF">&gt;</text>'
+                 f'<text x="{x0:.1f}" y="66" class="mono" font-size="22" fill="#e6eaff" textLength="{tw:.1f}" lengthAdjust="spacing" clip-path="url(#c{i})" xml:space="preserve">{escape(line)}</text>'
+                 f'<rect y="44" width="11" height="24" rx="2" fill="#FF6B9D"><animate attributeName="x" calcMode="discrete" keyTimes="{kts}" values="{xvs}" dur="{CYC}s" repeatCount="indefinite"/>'
+                 f'<animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect></g>')
+    pills = [("C-DAC  AI COURSE", "#00C9FF", None), (f"FOLLOWERS  {user['followers']}", "#B07CFF", None),
+             (f"REPOSITORIES  {len(repos)}", "#FF6B9D", None), ("OPEN TO INTERNSHIPS", "#06D6A0", "dot")]
+    widths = [len(t) * 8.4 + 34 + (14 if d else 0) for t, _, d in pills]
+    x = (W - (sum(widths) + 14 * (len(pills) - 1))) / 2
+    for (t, c, d), w in zip(pills, widths):
+        s.append(f'<rect x="{x:.0f}" y="96" width="{w:.0f}" height="32" rx="16" fill="{c}" fill-opacity=".12" stroke="{c}" stroke-opacity=".6"/>')
+        tx = x + w / 2
+        if d:
+            s.append(f'<circle cx="{x+20:.0f}" cy="112" r="4.5" fill="{c}" filter="url(#glow)"><animate attributeName="r" values="3.5;6;3.5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.6s" repeatCount="indefinite"/></circle>')
+            tx += 8
+        s.append(f'<text x="{tx:.0f}" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">{escape(t)}</text>')
+        x += w + 14
+    save("status", s)
+
+
+# ------------------------------------------------------------------ footer
+def footer_card():
+    import random
+    random.seed(11)
+    W, H = 1000, 230
+    s = open_svg(W, H)
+    s.append(f'<clipPath id="fc"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16"/></clipPath><g clip-path="url(#fc)">')
+    for k in range(34):
+        s.append(f'<circle cx="{random.randint(20,980)}" cy="{random.randint(14,150)}" r="{random.choice([1,1.4,2])}" fill="#00C9FF"><animate attributeName="opacity" values=".1;.9;.1" dur="{random.uniform(2.5,5):.1f}s" begin="{random.uniform(0,3):.1f}s" repeatCount="indefinite"/></circle>')
+    for amp, y0, op, dur, col in [(22, 168, .22, 11, "#00C9FF"), (16, 180, .20, 8, "#8E54E9"), (12, 192, .22, 6, "#FF6B9D")]:
+        d = f"M-250 {y0} " + " ".join(["q 62.5 -%d 125 0 t 125 0" % amp] + ["t 125 0"] * 15) + f" V{H} H-250 Z"
+        s.append(f'<path d="{d}" fill="{col}" fill-opacity="{op}"><animateTransform attributeName="transform" type="translate" from="0 0" to="250 0" dur="{dur}s" repeatCount="indefinite"/></path>')
+    s.append('<text x="500" y="70" text-anchor="middle" font-size="34" font-weight="800" fill="url(#ac)" filter="url(#glow)">Thanks for stopping by</text>')
+    s.append('<text x="500" y="102" text-anchor="middle" font-size="16" fill="#cdd5ff" letter-spacing="1">Let’s build something intelligent together.</text>')
+    s.append('<text x="500" y="140" text-anchor="middle" class="mono" font-size="15" fill="#7fe7ff">$ echo "see you in the next commit"<tspan class="cur" fill="#FF6B9D">_</tspan></text>')
+    today = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y")
+    s.append(f'<text x="500" y="214" text-anchor="middle" font-size="12" fill="#9fb0ff" letter-spacing="1.5" opacity=".9">LAST UPDATED {today.upper()}  •  BUILT WITH PYTHON + GITHUB ACTIONS</text>')
+    s.append("</g>")
+    save("footer", s)
+
+
 stats_card()
 langs_card()
 streak_card()
 heatmap_card()
+status_card()
+footer_card()
 print("done:", len(repos), "repos; langs", list(langs)[:5], "; contrib", total_contrib)
