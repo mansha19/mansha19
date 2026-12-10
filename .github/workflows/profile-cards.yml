@@ -18,15 +18,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Your own stats + language cards (built from the GitHub API, no outside server)
-      - name: Generate stats and languages cards
+      # Stats, languages, streak and heatmap cards (built from the GitHub API, no outside server)
+      - name: Generate analytics cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: python scripts/generate_cards.py
 
-      # Streak + typing banner (these already worked for you)
-      - name: Download streak and typing banner
+      # Typing banner (this already worked for you)
+      - name: Download typing banner
         run: |
           fetch() {
             for i in 1 2 3 4 5; do
@@ -36,7 +36,6 @@ jobs:
             done
             echo "FAILED $2 (keeping old file)"
           }
-          fetch "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&border_radius=10" assets/streak.svg
           fetch "https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=620&lines=Learning+AI+%26+Machine+Learning;Turning+messy+data+into+decisions;Python+%7C+ML+%7C+Deep+Learning+%7C+Web;Open+to+internships+%26+collaboration" assets/typing.svg
 
       - name: Commit and push
