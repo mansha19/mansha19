@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
  
-<img src="assets/header.svg" width="100%" alt="header"/>
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/header.svg?v=2" width="100%" alt="header"/>
  
 <a href="https://github.com/mansha19">
-  <img src="assets/typing.svg" alt="Typing SVG"/>
+  <img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/typing.svg" alt="Typing SVG"/>
 </a>
  
 <br/><br/>
@@ -143,17 +143,16 @@ Learning JavaScript one concept at a time.
 </table>
  
 <!-- ===================== STATS ===================== -->
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
  
 <div align="center">
  
-<img width="48%" src="assets/stats.svg" alt="GitHub stats"/>
-<img width="48%" src="assets/langs.svg" alt="Top languages"/>
+<img width="49%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/stats.svg" alt="GitHub stats"/>
+<img width="49%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/langs.svg" alt="Top languages"/>
  
-<br/>
+<img width="99%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/streak.svg" alt="GitHub streak"/>
  
-<img src="assets/streak.svg" alt="GitHub streak"/>
- 
+<img width="99%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/heatmap.svg" alt="Contribution heatmap"/>
  
 </div>
  
@@ -193,7 +192,7 @@ flowchart LR
 <br/><br/>
  
 *"Data is the new oil, but only if you refine it."* ✨
-
+ 
 <img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/footer.svg?v=2" width="100%" alt="footer"/>
  
 </div>
