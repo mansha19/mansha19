@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6C63FF,50:8E54E9,100:00C9FF&text=Mansha%20Manglani&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%E2%80%A2%20C-DAC%20AI%20Student&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
+<img src="assets/header.svg" width="100%" alt="header"/>
 
 <a href="https://github.com/mansha19">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=620&lines=Learning+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+messy+data+into+decisions+%F0%9F%93%8A;Python+%E2%80%A2+ML+%E2%80%A2+Deep+Learning+%E2%80%A2+Web;Open+to+internships+%26+collaboration+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="assets/typing.svg" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -147,16 +147,16 @@ Learning JavaScript one concept at a time.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mansha19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=14400" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansha19&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=14400" alt="Top languages"/>
+<img height="180" src="assets/stats.svg" alt="GitHub stats"/>
+<img height="180" src="assets/langs.svg" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=mansha19&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
+<img src="assets/streak.svg" alt="GitHub streak"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mansha19&bg_color=1a1b27&color=8E54E9&line=6C63FF&point=00C9FF&area=true&area_color=6C63FF&hide_border=true" alt="Contribution graph" width="95%"/>
+<img src="assets/activity.svg" alt="Contribution graph" width="95%"/>
 
 </div>
 
@@ -183,6 +183,6 @@ Learning JavaScript one concept at a time.
 
 *"Data is the new oil, but only if you refine it."* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C9FF,50:8E54E9,100:6C63FF&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
