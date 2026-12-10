@@ -3,7 +3,7 @@
  
 <img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/header.svg?v=2" width="100%" alt="header"/>
  
-<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/status.svg?v=1" width="100%" alt="Status: learning AI and machine learning, C-DAC AI course, open to internships and collaborations"/>
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/status.svg?v=1" width="100%" alt="Status: learning AI and machine learning, C-DAC AI course, Open to Internships and Collaborations"/>
  
 </div>
  
@@ -13,7 +13,7 @@
 ## 👩‍💻 About Me
  
 <div align="center">
-<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/about.svg?v=1" width="100%" alt="About Mansha: AI and Data Science learner pursuing the C-DAC Artificial Intelligence course, open to internships, projects and collaborations"/>
+<img src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/about.svg?v=1" width="100%" alt="About Mansha: AI and Data Science learner pursuing the C-DAC Artificial Intelligence course, Open to Job, Projects and Collaborations"/>
 </div>
  
 <!-- ===================== CDAC ===================== -->
