@@ -1,21 +1,58 @@
-name: Profile Summary Cards
+name: Update Profile Assets
 
 on:
   schedule:
-    - cron: "0 0 * * *"      # daily at midnight UTC
-  workflow_dispatch:         # manual "Run workflow" button
+    - cron: "0 0 * * *"      # every day
+  workflow_dispatch:         # manual run button
+
+permissions:
+  contents: write
 
 jobs:
-  generate:
+  update:
     runs-on: ubuntu-latest
-    name: generate-github-profile-summary-cards
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          UTC_OFFSET: 5.5     # India (IST) for the productive-time card
+
+      - name: Download header, stats and graphs as SVG files
+        run: |
+          mkdir -p assets
+          U=mansha19
+
+          fetch() {
+            url="$1"; out="$2"
+            for i in 1 2 3 4 5; do
+              curl -sL --max-time 60 -A "Mozilla/5.0" "$url" -o /tmp/f.svg
+              if grep -q "<svg" /tmp/f.svg && ! grep -qiE "rate limit|something went wrong|could not fetch|maximum retries" /tmp/f.svg; then
+                mv /tmp/f.svg "$out"; echo "OK   $out"; return 0
+              fi
+              echo "retry $i for $out"; sleep 15
+            done
+            echo "FAILED $out (keeping old file if any)"
+          }
+
+          fetch "https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6C63FF,50:8E54E9,100:00C9FF&text=Mansha%20Manglani&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%E2%80%A2%20C-DAC%20AI%20Student&descSize=20&descAlignY=60&animation=fadeIn" assets/header.svg
+
+          fetch "https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C9FF,50:8E54E9,100:6C63FF&section=footer" assets/footer.svg
+
+          fetch "https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=620&lines=Learning+AI+%26+Machine+Learning;Turning+messy+data+into+decisions;Python+%7C+ML+%7C+Deep+Learning+%7C+Web;Open+to+internships+%26+collaboration" assets/typing.svg
+
+          fetch "https://github-readme-stats.vercel.app/api?username=$U&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" assets/stats.svg
+
+          fetch "https://github-readme-stats.vercel.app/api/top-langs/?username=$U&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" assets/langs.svg
+
+          fetch "https://streak-stats.demolab.com?user=$U&theme=tokyonight&hide_border=true&border_radius=10" assets/streak.svg
+
+          fetch "https://github-readme-activity-graph.vercel.app/graph?username=$U&bg_color=1a1b27&color=8E54E9&line=6C63FF&point=00C9FF&area=true&area_color=6C63FF&hide_border=true" assets/activity.svg
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update profile assets"
+            git push
+          fi
