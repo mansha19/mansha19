@@ -67,7 +67,7 @@
 <!-- ===================== ROADMAP ===================== -->
 ## 🧠 My AI Learning Pipeline
  
-<img width="99%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/Pipeline.svg" alt="Pipeline"/>
+<img width="99%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/pipeline.svg" alt="Pipeline"/>
 
  
 <!-- ===================== GOALS ===================== -->
