@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#150d3a"/><stop offset="1" stop-color="#062a45"/></linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C9FF"/><stop offset=".5" stop-color="#8E54E9"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8E54E9" stop-opacity=".35"/><stop offset="1" stop-color="#8E54E9" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
+.ln{stroke:#00C9FF;stroke-width:1;opacity:.25;stroke-dasharray:4 6;animation:flow 3s linear infinite}
+.nd{fill:#8E54E9;stroke:#00C9FF;stroke-width:1.5;animation:pulse 2.6s ease-in-out infinite}
+.pt{animation:tw 3.5s ease-in-out infinite}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+@keyframes pulse{0%,100%{opacity:.45;r:4}50%{opacity:1;r:6.5}}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:.9}}
+@keyframes blink{50%{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.r1{animation:rise .9s ease both} .r2{animation:rise .9s .25s ease both} .r3{animation:rise .9s .5s ease both}
+</style>
+<rect width="1000" height="280" rx="18" fill="url(#bg)"/>
+<ellipse cx="500" cy="140" rx="380" ry="120" fill="url(#gl)"/>
+<circle cx="531" cy="257" r="1" fill="#00C9FF" class="pt" style="animation-delay:1.6s"/><circle cx="249" cy="33" r="2" fill="#00C9FF" class="pt" style="animation-delay:0.4s"/><circle cx="796" cy="29" r="2" fill="#00C9FF" class="pt" style="animation-delay:0.9s"/><circle cx="288" cy="126" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:0.3s"/><circle cx="292" cy="156" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:0.2s"/><circle cx="779" cy="46" r="1" fill="#00C9FF" class="pt" style="animation-delay:2.5s"/><circle cx="796" cy="257" r="1" fill="#00C9FF" class="pt" style="animation-delay:2.3s"/><circle cx="606" cy="27" r="1" fill="#00C9FF" class="pt" style="animation-delay:0.2s"/><circle cx="336" cy="89" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:0.6s"/><circle cx="320" cy="161" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:2.2s"/><circle cx="385" cy="41" r="2" fill="#00C9FF" class="pt" style="animation-delay:2.3s"/><circle cx="392" cy="110" r="1" fill="#00C9FF" class="pt" style="animation-delay:2.2s"/><circle cx="264" cy="159" r="1" fill="#00C9FF" class="pt" style="animation-delay:2.5s"/><circle cx="708" cy="189" r="2" fill="#00C9FF" class="pt" style="animation-delay:1.7s"/><circle cx="521" cy="134" r="2" fill="#00C9FF" class="pt" style="animation-delay:3.7s"/><circle cx="570" cy="91" r="1" fill="#00C9FF" class="pt" style="animation-delay:3.2s"/><circle cx="449" cy="35" r="2" fill="#00C9FF" class="pt" style="animation-delay:1.2s"/><circle cx="706" cy="239" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:2.9s"/><circle cx="494" cy="170" r="1" fill="#00C9FF" class="pt" style="animation-delay:0.5s"/><circle cx="628" cy="57" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:0.6s"/><circle cx="700" cy="122" r="1" fill="#00C9FF" class="pt" style="animation-delay:3.8s"/><circle cx="279" cy="210" r="2" fill="#00C9FF" class="pt" style="animation-delay:2.3s"/><circle cx="521" cy="102" r="2" fill="#00C9FF" class="pt" style="animation-delay:1.4s"/><circle cx="708" cy="163" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:0.3s"/><circle cx="295" cy="256" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:1.9s"/><circle cx="266" cy="30" r="2" fill="#00C9FF" class="pt" style="animation-delay:2.8s"/><circle cx="791" cy="189" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:1.1s"/><circle cx="595" cy="242" r="2" fill="#00C9FF" class="pt" style="animation-delay:1.4s"/><circle cx="672" cy="105" r="1" fill="#00C9FF" class="pt" style="animation-delay:2.4s"/><circle cx="705" cy="30" r="1" fill="#00C9FF" class="pt" style="animation-delay:3.1s"/><circle cx="332" cy="204" r="1" fill="#00C9FF" class="pt" style="animation-delay:1.6s"/><circle cx="708" cy="35" r="1" fill="#00C9FF" class="pt" style="animation-delay:1.8s"/><circle cx="762" cy="86" r="1" fill="#00C9FF" class="pt" style="animation-delay:3.3s"/><circle cx="763" cy="86" r="2" fill="#00C9FF" class="pt" style="animation-delay:1.7s"/><circle cx="567" cy="189" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:3.8s"/><circle cx="354" cy="36" r="1" fill="#00C9FF" class="pt" style="animation-delay:0.6s"/><circle cx="438" cy="18" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:3.3s"/><circle cx="386" cy="82" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:0.0s"/><circle cx="629" cy="151" r="1.5" fill="#00C9FF" class="pt" style="animation-delay:2.4s"/><circle cx="526" cy="258" r="1" fill="#00C9FF" class="pt" style="animation-delay:2.8s"/>
+<line x1="30" y1="83" x2="95" y2="72" class="ln" style="animation-delay:0.0s"/>
+<line x1="30" y1="83" x2="95" y2="106" class="ln" style="animation-delay:0.4s"/>
+<line x1="30" y1="83" x2="95" y2="140" class="ln" style="animation-delay:0.8s"/>
+<line x1="30" y1="83" x2="95" y2="174" class="ln" style="animation-delay:1.2s"/>
+<line x1="30" y1="83" x2="95" y2="208" class="ln" style="animation-delay:1.6s"/>
+<line x1="30" y1="140" x2="95" y2="72" class="ln" style="animation-delay:2.0s"/>
+<line x1="30" y1="140" x2="95" y2="106" class="ln" style="animation-delay:2.4s"/>
+<line x1="30" y1="140" x2="95" y2="140" class="ln" style="animation-delay:2.8s"/>
+<line x1="30" y1="140" x2="95" y2="174" class="ln" style="animation-delay:3.2s"/>
+<line x1="30" y1="140" x2="95" y2="208" class="ln" style="animation-delay:0.0s"/>
+<line x1="30" y1="197" x2="95" y2="72" class="ln" style="animation-delay:0.4s"/>
+<line x1="30" y1="197" x2="95" y2="106" class="ln" style="animation-delay:0.8s"/>
+<line x1="30" y1="197" x2="95" y2="140" class="ln" style="animation-delay:1.2s"/>
+<line x1="30" y1="197" x2="95" y2="174" class="ln" style="animation-delay:1.6s"/>
+<line x1="30" y1="197" x2="95" y2="208" class="ln" style="animation-delay:2.0s"/>
+<line x1="95" y1="72" x2="160" y2="76" class="ln" style="animation-delay:2.4s"/>
+<line x1="95" y1="72" x2="160" y2="119" class="ln" style="animation-delay:2.8s"/>
+<line x1="95" y1="72" x2="160" y2="161" class="ln" style="animation-delay:3.2s"/>
+<line x1="95" y1="72" x2="160" y2="204" class="ln" style="animation-delay:0.0s"/>
+<line x1="95" y1="106" x2="160" y2="76" class="ln" style="animation-delay:0.4s"/>
+<line x1="95" y1="106" x2="160" y2="119" class="ln" style="animation-delay:0.8s"/>
+<line x1="95" y1="106" x2="160" y2="161" class="ln" style="animation-delay:1.2s"/>
+<line x1="95" y1="106" x2="160" y2="204" class="ln" style="animation-delay:1.6s"/>
+<line x1="95" y1="140" x2="160" y2="76" class="ln" style="animation-delay:2.0s"/>
+<line x1="95" y1="140" x2="160" y2="119" class="ln" style="animation-delay:2.4s"/>
+<line x1="95" y1="140" x2="160" y2="161" class="ln" style="animation-delay:2.8s"/>
+<line x1="95" y1="140" x2="160" y2="204" class="ln" style="animation-delay:3.2s"/>
+<line x1="95" y1="174" x2="160" y2="76" class="ln" style="animation-delay:0.0s"/>
+<line x1="95" y1="174" x2="160" y2="119" class="ln" style="animation-delay:0.4s"/>
+<line x1="95" y1="174" x2="160" y2="161" class="ln" style="animation-delay:0.8s"/>
+<line x1="95" y1="174" x2="160" y2="204" class="ln" style="animation-delay:1.2s"/>
+<line x1="95" y1="208" x2="160" y2="76" class="ln" style="animation-delay:1.6s"/>
+<line x1="95" y1="208" x2="160" y2="119" class="ln" style="animation-delay:2.0s"/>
+<line x1="95" y1="208" x2="160" y2="161" class="ln" style="animation-delay:2.4s"/>
+<line x1="95" y1="208" x2="160" y2="204" class="ln" style="animation-delay:2.8s"/>
+<circle cx="30" cy="83" r="5" class="nd" style="animation-delay:0.00s"/>
+<circle cx="30" cy="140" r="5" class="nd" style="animation-delay:0.35s"/>
+<circle cx="30" cy="197" r="5" class="nd" style="animation-delay:0.70s"/>
+<circle cx="95" cy="72" r="5" class="nd" style="animation-delay:1.05s"/>
+<circle cx="95" cy="106" r="5" class="nd" style="animation-delay:1.40s"/>
+<circle cx="95" cy="140" r="5" class="nd" style="animation-delay:1.75s"/>
+<circle cx="95" cy="174" r="5" class="nd" style="animation-delay:2.10s"/>
+<circle cx="95" cy="208" r="5" class="nd" style="animation-delay:0.00s"/>
+<circle cx="160" cy="76" r="5" class="nd" style="animation-delay:0.35s"/>
+<circle cx="160" cy="119" r="5" class="nd" style="animation-delay:0.70s"/>
+<circle cx="160" cy="161" r="5" class="nd" style="animation-delay:1.05s"/>
+<circle cx="160" cy="204" r="5" class="nd" style="animation-delay:1.40s"/>
+<line x1="840" y1="76" x2="905" y2="72" class="ln" style="animation-delay:0.0s"/>
+<line x1="840" y1="76" x2="905" y2="106" class="ln" style="animation-delay:0.4s"/>
+<line x1="840" y1="76" x2="905" y2="140" class="ln" style="animation-delay:0.8s"/>
+<line x1="840" y1="76" x2="905" y2="174" class="ln" style="animation-delay:1.2s"/>
+<line x1="840" y1="76" x2="905" y2="208" class="ln" style="animation-delay:1.6s"/>
+<line x1="840" y1="119" x2="905" y2="72" class="ln" style="animation-delay:2.0s"/>
+<line x1="840" y1="119" x2="905" y2="106" class="ln" style="animation-delay:2.4s"/>
+<line x1="840" y1="119" x2="905" y2="140" class="ln" style="animation-delay:2.8s"/>
+<line x1="840" y1="119" x2="905" y2="174" class="ln" style="animation-delay:3.2s"/>
+<line x1="840" y1="119" x2="905" y2="208" class="ln" style="animation-delay:0.0s"/>
+<line x1="840" y1="161" x2="905" y2="72" class="ln" style="animation-delay:0.4s"/>
+<line x1="840" y1="161" x2="905" y2="106" class="ln" style="animation-delay:0.8s"/>
+<line x1="840" y1="161" x2="905" y2="140" class="ln" style="animation-delay:1.2s"/>
+<line x1="840" y1="161" x2="905" y2="174" class="ln" style="animation-delay:1.6s"/>
+<line x1="840" y1="161" x2="905" y2="208" class="ln" style="animation-delay:2.0s"/>
+<line x1="840" y1="204" x2="905" y2="72" class="ln" style="animation-delay:2.4s"/>
+<line x1="840" y1="204" x2="905" y2="106" class="ln" style="animation-delay:2.8s"/>
+<line x1="840" y1="204" x2="905" y2="140" class="ln" style="animation-delay:3.2s"/>
+<line x1="840" y1="204" x2="905" y2="174" class="ln" style="animation-delay:0.0s"/>
+<line x1="840" y1="204" x2="905" y2="208" class="ln" style="animation-delay:0.4s"/>
+<line x1="905" y1="72" x2="970" y2="83" class="ln" style="animation-delay:0.8s"/>
+<line x1="905" y1="72" x2="970" y2="140" class="ln" style="animation-delay:1.2s"/>
+<line x1="905" y1="72" x2="970" y2="197" class="ln" style="animation-delay:1.6s"/>
+<line x1="905" y1="106" x2="970" y2="83" class="ln" style="animation-delay:2.0s"/>
+<line x1="905" y1="106" x2="970" y2="140" class="ln" style="animation-delay:2.4s"/>
+<line x1="905" y1="106" x2="970" y2="197" class="ln" style="animation-delay:2.8s"/>
+<line x1="905" y1="140" x2="970" y2="83" class="ln" style="animation-delay:3.2s"/>
+<line x1="905" y1="140" x2="970" y2="140" class="ln" style="animation-delay:0.0s"/>
+<line x1="905" y1="140" x2="970" y2="197" class="ln" style="animation-delay:0.4s"/>
+<line x1="905" y1="174" x2="970" y2="83" class="ln" style="animation-delay:0.8s"/>
+<line x1="905" y1="174" x2="970" y2="140" class="ln" style="animation-delay:1.2s"/>
+<line x1="905" y1="174" x2="970" y2="197" class="ln" style="animation-delay:1.6s"/>
+<line x1="905" y1="208" x2="970" y2="83" class="ln" style="animation-delay:2.0s"/>
+<line x1="905" y1="208" x2="970" y2="140" class="ln" style="animation-delay:2.4s"/>
+<line x1="905" y1="208" x2="970" y2="197" class="ln" style="animation-delay:2.8s"/>
+<circle cx="840" cy="76" r="5" class="nd" style="animation-delay:0.00s"/>
+<circle cx="840" cy="119" r="5" class="nd" style="animation-delay:0.35s"/>
+<circle cx="840" cy="161" r="5" class="nd" style="animation-delay:0.70s"/>
+<circle cx="840" cy="204" r="5" class="nd" style="animation-delay:1.05s"/>
+<circle cx="905" cy="72" r="5" class="nd" style="animation-delay:1.40s"/>
+<circle cx="905" cy="106" r="5" class="nd" style="animation-delay:1.75s"/>
+<circle cx="905" cy="140" r="5" class="nd" style="animation-delay:2.10s"/>
+<circle cx="905" cy="174" r="5" class="nd" style="animation-delay:0.00s"/>
+<circle cx="905" cy="208" r="5" class="nd" style="animation-delay:0.35s"/>
+<circle cx="970" cy="83" r="5" class="nd" style="animation-delay:0.70s"/>
+<circle cx="970" cy="140" r="5" class="nd" style="animation-delay:1.05s"/>
+<circle cx="970" cy="197" r="5" class="nd" style="animation-delay:1.40s"/>
+<g text-anchor="middle">
+<text x="500" y="52" font-size="13" fill="#7fe7ff" letter-spacing="6" class="r1">&lt; ARTIFICIAL INTELLIGENCE /&gt;</text>
+<text x="500" y="128" font-size="60" font-weight="800" fill="url(#tx)" class="r1">Mansha Manglani</text>
+<text x="500" y="172" font-size="21" fill="#d6dcff" letter-spacing="3" class="r2">Machine Learning  •  Deep Learning  •  Data Science</text>
+<text x="500" y="222" font-size="16" fill="#00C9FF" font-family="Consolas,Menlo,monospace" class="r3">&gt; C-DAC AI student · training models, shipping projects<tspan class="cur">_</tspan></text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjZjZkMzUxOC03NTRjLTQzMmYtYmMxYS1hNTM4NGNhODA3NGYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDITUlfUtSsrXPP+tAsOuKwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowM2Y5NDQxOC1kZjg3LTRjMzAtOThkMy02ZjM1ZWM5MmQzMzRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4YfpIqUx7M47S1BNE0RChAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggg5mTU+6Y77d4j6iHp7rUZ80LMZMJv+w72/wmmMT1bL2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKfPqLAx2jSIGOTRqngyZsgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMb9MVRpqq4dTXDo8Sc03ufcESBTyFyaBT0BDLMQb9G0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTPwZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNmNmQzNTE4LTc1NGMtNDMyZi1iYzFhLWE1Mzg0Y2E4MDc0Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZkNzhiMjljLWVhY2UtNGY2ZS1hMDJhLTViMWNjMWUzYWZiMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCDmZNT7pjvt3iPqIenutRnzQsxkwm/7Dvb/CaYxPVsvaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggs1jmxtMaR1X/oHAPYf4c4MtRBdkAA/WCUMdxoQCx2K+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7zVWT3dxSdfSngRO+0zeiWpgqduNxnRSJLfHcQdoa050Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMANDccVXWCBGgghy/R7Hf3BKq+NuS8yIweebx6Oi+cCsG7ivrcIJtK3k08LejvHvWwUJYa+IZcKTwSGC44L8Io=</c2pa:manifest></metadata></svg>
