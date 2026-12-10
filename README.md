@@ -67,16 +67,8 @@
 <!-- ===================== ROADMAP ===================== -->
 ## 🧠 My AI Learning Pipeline
  
-```mermaid
-flowchart LR
-    A[📥 Data<br/>Python & SQL] --> B[🧹 Cleaning<br/>pandas] --> C[📊 EDA<br/>Matplotlib & Seaborn] --> D[🤖 ML Models<br/>scikit-learn] --> E[🧠 Deep Learning<br/>TensorFlow / Keras] --> F[🚀 Deploy<br/>Streamlit]
-    style A fill:#0d1117,stroke:#00C9FF,color:#fff
-    style B fill:#0d1117,stroke:#00C9FF,color:#fff
-    style C fill:#0d1117,stroke:#8E54E9,color:#fff
-    style D fill:#0d1117,stroke:#8E54E9,color:#fff
-    style E fill:#0d1117,stroke:#FF6B9D,color:#fff
-    style F fill:#0d1117,stroke:#FF6B9D,color:#fff
-```
+<img width="99%" src="https://raw.githubusercontent.com/mansha19/mansha19/main/assets/Pipeline.svg" alt="Pipeline"/>
+
  
 <!-- ===================== GOALS ===================== -->
 ## 🎯 Goals
