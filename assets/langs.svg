@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="274" viewBox="0 0 495 274">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1040"/></linearGradient>
-<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C9FF"/><stop offset="1" stop-color="#8E54E9"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".6" stop-color="#120c33"/><stop offset="1" stop-color="#06263f"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C9FF"/><stop offset=".55" stop-color="#8E54E9"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00C9FF" stop-opacity=".7"/><stop offset=".5" stop-color="#8E54E9" stop-opacity=".5"/><stop offset="1" stop-color="#FF6B9D" stop-opacity=".7"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
 text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
-.t{font-size:19px;font-weight:700;fill:url(#ac)}
-.l{font-size:14px;fill:#c9d1f0}
-.v{font-size:15px;font-weight:700;fill:#ffffff}
-.row{opacity:0;animation:in .6s ease forwards}
+.mono{font-family:Consolas,Menlo,'Courier New',monospace}
+.prompt{font-size:14px;fill:#00C9FF}
+.dim{fill:#8f9bd6}
+.lab{font-size:12px;fill:#9fb0ff;letter-spacing:1px}
+.num{font-size:28px;font-weight:800;fill:url(#ac)}
+.l{font-size:13px;fill:#d6dcff}
+.in{opacity:0;animation:in .7s ease forwards}
+.cur{animation:blink 1s steps(1) infinite}
 @keyframes in{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
 </style>
-<rect x="1" y="1" width="493" height="272" rx="14" fill="url(#bg)" stroke="#33336b"/>
-<text x="25" y="38" class="t">Top Languages</text>
-<g class="row" style="animation-delay:0.0s"><text x="25" y="84" class="l">HTML</text><rect x="150" y="72" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="72" width="75" height="12" rx="6" fill="#E34F26"/><text x="465" y="84" class="v" text-anchor="end" style="font-size:12px">28%</text></g>
-<g class="row" style="animation-delay:0.15s"><text x="25" y="118" class="l">PHP</text><rect x="150" y="106" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="106" width="74" height="12" rx="6" fill="#777BB4"/><text x="465" y="118" class="v" text-anchor="end" style="font-size:12px">27%</text></g>
-<g class="row" style="animation-delay:0.3s"><text x="25" y="152" class="l">CSS</text><rect x="150" y="140" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="140" width="60" height="12" rx="6" fill="#1572B6"/><text x="465" y="152" class="v" text-anchor="end" style="font-size:12px">22%</text></g>
-<g class="row" style="animation-delay:0.44999999999999996s"><text x="25" y="186" class="l">JavaScript</text><rect x="150" y="174" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="174" width="53" height="12" rx="6" fill="#F7DF1E"/><text x="465" y="186" class="v" text-anchor="end" style="font-size:12px">20%</text></g>
-<g class="row" style="animation-delay:0.6s"><text x="25" y="220" class="l">Hack</text><rect x="150" y="208" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="208" width="7" height="12" rx="6" fill="#8E54E9"/><text x="465" y="220" class="v" text-anchor="end" style="font-size:12px">2%</text></g>
-<g class="row" style="animation-delay:0.75s"><text x="25" y="254" class="l">Python</text><rect x="150" y="242" width="270" height="12" rx="6" fill="#23234d"/><rect x="150" y="242" width="4" height="12" rx="6" fill="#3776AB"/><text x="465" y="254" class="v" text-anchor="end" style="font-size:12px">0%</text></g>
+<rect x="1" y="1" width="493" height="228" rx="16" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/>
+<text x="24" y="34" class="mono prompt">$ top --languages --source own-repos<tspan class="cur">_</tspan></text><g fill="#FF6B9D"><circle cx="469" cy="26" r="4"/></g>
+<clipPath id="cp"><rect x="24" y="58" width="447" height="16" rx="8"/></clipPath><g clip-path="url(#cp)" class="in">
+<rect x="24.0" y="58" width="124.8" height="16" fill="#E34F26"/>
+<rect x="148.8" y="58" width="122.3" height="16" fill="#8892BF"/>
+<rect x="271.1" y="58" width="99.4" height="16" fill="#2965F1"/>
+<rect x="370.5" y="58" width="88.4" height="16" fill="#F7DF1E"/>
+<rect x="458.9" y="58" width="10.9" height="16" fill="#FFD166"/>
+<rect x="469.8" y="58" width="1.2" height="16" fill="#4B8BBE"/>
+</g>
+<g class="in" style="animation-delay:0.0s"><circle cx="30" cy="108" r="6" fill="#E34F26" filter="url(#glow)"/><text x="44" y="112" class="l">HTML</text><text x="224" y="112" class="l" text-anchor="end" style="font-weight:700">28%</text></g>
+<g class="in" style="animation-delay:0.12s"><circle cx="30" cy="144" r="6" fill="#8892BF" filter="url(#glow)"/><text x="44" y="148" class="l">PHP</text><text x="224" y="148" class="l" text-anchor="end" style="font-weight:700">27%</text></g>
+<g class="in" style="animation-delay:0.24s"><circle cx="30" cy="180" r="6" fill="#2965F1" filter="url(#glow)"/><text x="44" y="184" class="l">CSS</text><text x="224" y="184" class="l" text-anchor="end" style="font-weight:700">22%</text></g>
+<g class="in" style="animation-delay:0.36s"><circle cx="260" cy="108" r="6" fill="#F7DF1E" filter="url(#glow)"/><text x="274" y="112" class="l">JavaScript</text><text x="454" y="112" class="l" text-anchor="end" style="font-weight:700">20%</text></g>
+<g class="in" style="animation-delay:0.48s"><circle cx="260" cy="144" r="6" fill="#FFD166" filter="url(#glow)"/><text x="274" y="148" class="l">Hack</text><text x="454" y="148" class="l" text-anchor="end" style="font-weight:700">2%</text></g>
+<g class="in" style="animation-delay:0.6s"><circle cx="260" cy="180" r="6" fill="#4B8BBE" filter="url(#glow)"/><text x="274" y="184" class="l">Python</text><text x="454" y="184" class="l" text-anchor="end" style="font-weight:700">0%</text></g>
 </svg>
