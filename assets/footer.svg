@@ -60,6 +60,6 @@ text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
 <text x="500" y="70" text-anchor="middle" font-size="34" font-weight="800" fill="url(#ac)" filter="url(#glow)">Thanks for stopping by</text>
 <text x="500" y="102" text-anchor="middle" font-size="16" fill="#cdd5ff" letter-spacing="1">Let’s build something intelligent together.</text>
 <text x="500" y="140" text-anchor="middle" class="mono" font-size="15" fill="#7fe7ff">$ echo "see you in the next commit"<tspan class="cur" fill="#FF6B9D">_</tspan></text>
-<text x="500" y="214" text-anchor="middle" font-size="12" fill="#9fb0ff" letter-spacing="1.5" opacity=".9">LAST UPDATED 10 DEC 2026  •  BUILT WITH PYTHON + GITHUB ACTIONS</text>
+<text x="500" y="214" text-anchor="middle" font-size="12" fill="#9fb0ff" letter-spacing="1.5" opacity=".9">LAST UPDATED 11 DEC 2026  •  BUILT WITH PYTHON + GITHUB ACTIONS</text>
 </g>
 </svg>

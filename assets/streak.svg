@@ -23,10 +23,10 @@ text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
 <line x1="333" y1="60" x2="333" y2="145" stroke="#ffffff" stroke-opacity=".15"/>
 <line x1="666" y1="60" x2="666" y2="145" stroke="#ffffff" stroke-opacity=".15"/>
 <g class="in" style="animation-delay:0.0s">
-<text x="167" y="98" class="num" text-anchor="middle" style="font-size:38px" filter="url(#glow)">48</text><text x="167" y="128" class="lab" text-anchor="middle">TOTAL CONTRIBUTIONS</text><text x="167" y="146" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">Dec 7 – Dec 10</text>
+<text x="167" y="98" class="num" text-anchor="middle" style="font-size:38px" filter="url(#glow)">72</text><text x="167" y="128" class="lab" text-anchor="middle">TOTAL CONTRIBUTIONS</text><text x="167" y="146" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">Dec 7 – Dec 11</text>
 </g>
 <g class="in" style="animation-delay:0.2s">
-<circle cx="500" cy="92" r="34" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="7"/><circle cx="500" cy="92" r="34" fill="none" stroke="url(#ac)" stroke-width="7" stroke-linecap="round" stroke-dasharray="7.1 213.6" transform="rotate(-90 500 92)" filter="url(#glow)"/><text x="500" y="101" class="num" text-anchor="middle" style="font-size:26px">1</text><text x="500" y="150" class="lab" text-anchor="middle">CURRENT STREAK</text><text x="500" y="166" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">ending Dec 10</text>
+<circle cx="500" cy="92" r="34" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="7"/><circle cx="500" cy="92" r="34" fill="none" stroke="url(#ac)" stroke-width="7" stroke-linecap="round" stroke-dasharray="14.2 213.6" transform="rotate(-90 500 92)" filter="url(#glow)"/><text x="500" y="101" class="num" text-anchor="middle" style="font-size:26px">2</text><text x="500" y="150" class="lab" text-anchor="middle">CURRENT STREAK</text><text x="500" y="166" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">ending Dec 11</text>
 </g>
 <g class="in" style="animation-delay:0.4s">
 <text x="833" y="98" class="num" text-anchor="middle" style="font-size:38px" filter="url(#glow)">3</text><text x="833" y="128" class="lab" text-anchor="middle">LONGEST STREAK</text><text x="833" y="146" class="lab dim" text-anchor="middle" style="font-size:11px;letter-spacing:0">Dec 1 – Dec 3</text>
