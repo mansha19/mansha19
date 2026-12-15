@@ -26,9 +26,9 @@ text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
 <rect x="139" y="96" width="168" height="32" rx="16" fill="#00C9FF" fill-opacity=".12" stroke="#00C9FF" stroke-opacity=".6"/>
 <text x="224" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">C-DAC  AI COURSE</text>
 <rect x="322" y="96" width="135" height="32" rx="16" fill="#B07CFF" fill-opacity=".12" stroke="#B07CFF" stroke-opacity=".6"/>
-<text x="389" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">FOLLOWERS  2</text>
+<text x="389" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">FOLLOWERS  3</text>
 <rect x="471" y="96" width="168" height="32" rx="16" fill="#FF6B9D" fill-opacity=".12" stroke="#FF6B9D" stroke-opacity=".6"/>
-<text x="555" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">REPOSITORIES  11</text>
+<text x="555" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">REPOSITORIES  12</text>
 <rect x="653" y="96" width="208" height="32" rx="16" fill="#06D6A0" fill-opacity=".12" stroke="#06D6A0" stroke-opacity=".6"/>
 <circle cx="673" cy="112" r="4.5" fill="#06D6A0" filter="url(#glow)"><animate attributeName="r" values="3.5;6;3.5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="765" y="117" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">OPEN TO INTERNSHIPS</text>

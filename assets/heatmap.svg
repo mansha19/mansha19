@@ -384,8 +384,8 @@ text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
 <rect x="908" y="170" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.47s"><title>2026-11-28: 0</title></rect>
 <rect x="926" y="62" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.50s"><title>2026-11-29: 0</title></rect>
 <rect x="926" y="80" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.50s"><title>2026-11-30: 0</title></rect>
-<rect x="926" y="98" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.50s"><title>2026-12-01: 1</title></rect>
-<rect x="926" y="116" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.50s"><title>2026-12-02: 2</title></rect>
+<rect x="926" y="98" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.50s"><title>2026-12-01: 2</title></rect>
+<rect x="926" y="116" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.50s"><title>2026-12-02: 1</title></rect>
 <rect x="926" y="134" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.50s"><title>2026-12-03: 2</title></rect>
 <rect x="926" y="152" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.50s"><title>2026-12-04: 0</title></rect>
 <rect x="926" y="170" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.50s"><title>2026-12-05: 0</title></rect>
@@ -393,11 +393,12 @@ text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
 <rect x="944" y="80" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.53s"><title>2026-12-07: 0</title></rect>
 <rect x="944" y="98" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.53s"><title>2026-12-08: 0</title></rect>
 <rect x="944" y="116" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.53s"><title>2026-12-09: 0</title></rect>
-<rect x="944" y="134" width="14" height="14" rx="3" fill="#B07CFF" class="in" style="animation-delay:1.53s"><title>2026-12-10: 47</title></rect>
+<rect x="944" y="134" width="14" height="14" rx="3" fill="#B07CFF" class="in" style="animation-delay:1.53s"><title>2026-12-10: 53</title></rect>
 <rect x="944" y="152" width="14" height="14" rx="3" fill="#1294b8" class="in" style="animation-delay:1.53s"><title>2026-12-11: 21</title></rect>
 <rect x="944" y="170" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.53s"><title>2026-12-12: 0</title></rect>
 <rect x="962" y="62" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.56s"><title>2026-12-13: 0</title></rect>
-<rect x="962" y="80" width="14" height="14" rx="3" fill="#151a35" class="in" style="animation-delay:1.56s"><title>2026-12-14: 0</title></rect>
+<rect x="962" y="80" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.56s"><title>2026-12-14: 13</title></rect>
+<rect x="962" y="98" width="14" height="14" rx="3" fill="#14456e" class="in" style="animation-delay:1.56s"><title>2026-12-15: 11</title></rect>
 <text x="787" y="201" class="lab" text-anchor="end" style="font-size:11px">Less</text>
 <rect x="795" y="190" width="14" height="14" rx="3" fill="#151a35"/>
 <rect x="815" y="190" width="14" height="14" rx="3" fill="#14456e"/>
